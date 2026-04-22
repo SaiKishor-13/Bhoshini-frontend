@@ -1,0 +1,65 @@
+// Malayalam Vowels (Swarangal)
+export const MALAYALAM_VOWELS = [
+  { letter: "അ", transliteration: "a", pronunciation: "a (as in 'apple')" },
+  { letter: "ആ", transliteration: "aa", pronunciation: "aa (as in 'father')" },
+  { letter: "ഇ", transliteration: "i", pronunciation: "i (as in 'it')" },
+  { letter: "ഈ", transliteration: "ee", pronunciation: "ee (as in 'feet')" },
+  { letter: "ഉ", transliteration: "u", pronunciation: "u (as in 'put')" },
+  { letter: "ഊ", transliteration: "oo", pronunciation: "oo (as in 'food')" },
+  { letter: "ഋ", transliteration: "ru", pronunciation: "ru (as in 'rude')" },
+  { letter: "എ", transliteration: "e", pronunciation: "e (as in 'egg')" },
+  { letter: "ഏ", transliteration: "ae", pronunciation: "ae (as in 'say')" },
+  { letter: "ഐ", transliteration: "ai", pronunciation: "ai (as in 'aisle')" },
+  { letter: "ഒ", transliteration: "o", pronunciation: "o (as in 'off')" },
+  { letter: "ഓ", transliteration: "oo", pronunciation: "oo (as in 'go')" },
+  { letter: "ഔ", transliteration: "au", pronunciation: "au (as in 'out')" },
+  { letter: "അം", transliteration: "am", pronunciation: "am (nasal sound)" },
+  { letter: "അഃ", transliteration: "ah", pronunciation: "ah (aspirated)" },
+];
+
+// Malayalam Consonants (Vyanjanangal)
+export const MALAYALAM_CONSONANTS = [
+  { letter: "ക", transliteration: "ka", pronunciation: "ka (as in 'kite')" },
+  { letter: "ഖ", transliteration: "kha", pronunciation: "kha (aspirated k)" },
+  { letter: "ഗ", transliteration: "ga", pronunciation: "ga (as in 'gate')" },
+  { letter: "ഘ", transliteration: "gha", pronunciation: "gha (aspirated g)" },
+  { letter: "ങ", transliteration: "nga", pronunciation: "nga (as in 'sing')" },
+  { letter: "ച", transliteration: "cha", pronunciation: "cha (as in 'chair')" },
+  { letter: "ഛ", transliteration: "chha", pronunciation: "chha (aspirated ch)" },
+  { letter: "ജ", transliteration: "ja", pronunciation: "ja (as in 'jar')" },
+  { letter: "ഝ", transliteration: "jha", pronunciation: "jha (aspirated j)" },
+  { letter: "ഞ", transliteration: "nya", pronunciation: "nya (as in 'canyon')" },
+  { letter: "ട", transliteration: "ta", pronunciation: "ta (retroflex t)" },
+  { letter: "ഠ", transliteration: "tha", pronunciation: "tha (aspirated retroflex t)" },
+  { letter: "ഡ", transliteration: "da", pronunciation: "da (retroflex d)" },
+  { letter: "ഢ", transliteration: "dha", pronunciation: "dha (aspirated retroflex d)" },
+  { letter: "ണ", transliteration: "na", pronunciation: "na (retroflex n)" },
+  { letter: "ത", transliteration: "tha", pronunciation: "tha (as in 'thin')" },
+  { letter: "ഥ", transliteration: "thha", pronunciation: "thha (aspirated th)" },
+  { letter: "ദ", transliteration: "dha", pronunciation: "dha (as in 'the')" },
+  { letter: "ധ", transliteration: "dhha", pronunciation: "dhha (aspirated dh)" },
+  { letter: "ന", transliteration: "na", pronunciation: "na (as in 'name')" },
+  { letter: "പ", transliteration: "pa", pronunciation: "pa (as in 'pan')" },
+  { letter: "ഫ", transliteration: "pha", pronunciation: "pha (as in 'phone')" },
+  { letter: "ബ", transliteration: "ba", pronunciation: "ba (as in 'ball')" },
+  { letter: "ഭ", transliteration: "bha", pronunciation: "bha (aspirated b)" },
+  { letter: "മ", transliteration: "ma", pronunciation: "ma (as in 'man')" },
+  { letter: "യ", transliteration: "ya", pronunciation: "ya (as in 'yes')" },
+  { letter: "ര", transliteration: "ra", pronunciation: "ra (rolled r)" },
+  { letter: "ല", transliteration: "la", pronunciation: "la (as in 'lamp')" },
+  { letter: "വ", transliteration: "va", pronunciation: "va (as in 'van')" },
+  { letter: "ശ", transliteration: "sha", pronunciation: "sha (as in 'shoe')" },
+  { letter: "ഷ", transliteration: "sha", pronunciation: "sha (retroflex sh)" },
+  { letter: "സ", transliteration: "sa", pronunciation: "sa (as in 'sun')" },
+  { letter: "ഹ", transliteration: "ha", pronunciation: "ha (as in 'hat')" },
+  { letter: "ള", transliteration: "la", pronunciation: "la (retroflex l)" },
+  { letter: "ഴ", transliteration: "zha", pronunciation: "zha (unique Malayalam sound)" },
+  { letter: "റ", transliteration: "ra", pronunciation: "ra (trilled r)" },
+];
+
+export const PASSING_SCORE_THRESHOLD = 80;
+
+export const APP_CONFIG = {
+  appName: "MalayalamTutor",
+  supportEmail: "support@malayalamtutor.app",
+};
